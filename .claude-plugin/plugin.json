@@ -1,0 +1,9 @@
+{
+  "name": "openai-api-docs",
+  "version": "1.0.0",
+  "description": "Comprehensive documentation for OpenAI APIs including Voice Agents SDK, organized as searchable skills with progressive disclosure",
+  "author": {
+    "name": "OpenAI API Docs Team",
+    "email": "docs@example.com"
+  }
+}

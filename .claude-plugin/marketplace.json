@@ -1,0 +1,13 @@
+{
+  "name": "openai-docs-local",
+  "owner": {
+    "name": "Local Development"
+  },
+  "plugins": [
+    {
+      "name": "openai-api-docs",
+      "source": ".",
+      "description": "Comprehensive documentation for OpenAI APIs including Voice Agents SDK"
+    }
+  ]
+}
