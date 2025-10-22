@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "openai-api-docs",
-      "source": ".",
+      "source": "./",
       "description": "Comprehensive documentation for OpenAI APIs including Voice Agents SDK"
     }
   ]
